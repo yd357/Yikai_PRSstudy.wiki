@@ -1,4 +1,4 @@
-\documentclass{article}
+`\documentclass{article}
 \usepackage{amsmath}
 \usepackage{amsfonts}
 \usepackage{amssymb}
@@ -45,3 +45,4 @@ Where \( \mathbf{L} \) is the LD correlation matrix from the reference sample, \
 The wMTBLUP method allows efficient integration of GWAS summary statistics across multiple traits to improve polygenic prediction accuracy within a single population, without requiring individual-level data.
 
 \end{document}
+`
