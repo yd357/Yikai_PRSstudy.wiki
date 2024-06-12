@@ -1,4 +1,6 @@
-# wMTBLUP (weighted Multi-Trait Summary Statistic BLUP)
+# wMTBLUP
+
+## # wMTBLUP (weighted Multi-Trait Summary Statistic BLUP)
 
 ## Overview
 
